@@ -1,0 +1,146 @@
+region,country,varietal,color
+Piedmont,Italy,Nebbiolo,Red
+Piedmont,Italy,Barbera,Red
+Piedmont,Italy,Dolcetto,Red
+Tuscany,Italy,Sangiovese,Red
+Tuscany,Italy,Canaiolo,Red
+Veneto,Italy,Corvina,Red
+Veneto,Italy,Rondinella,Red
+Veneto,Italy,Garganega,White
+Lombardy,Italy,Pinot Noir,Red
+Lombardy,Italy,Chardonnay,White
+Sicily,Italy,Nero d'Avola,Red
+Sicily,Italy,Grillo,White
+Sardinia,Italy,Cannonau,Red
+Sardinia,Italy,Vermentino,White
+Umbria,Italy,Sagrantino,Red
+Umbria,Italy,Grechetto,White
+Trentino-Alto Adige,Italy,Lagrein,Red
+Trentino-Alto Adige,Italy,Gewürztraminer,White
+Emilia-Romagna,Italy,Lambrusco,Red
+Campania,Italy,Aglianico,Red
+Campania,Italy,Fiano,White
+Puglia,Italy,Primitivo,Red
+Puglia,Italy,Negroamaro,Red
+Abruzzo,Italy,Montepulciano,Red
+Abruzzo,Italy,Trebbiano,White
+Bordeaux,France,Cabernet Sauvignon,Red
+Bordeaux,France,Merlot,Red
+Bordeaux,France,Sauvignon Blanc,White
+Burgundy,France,Pinot Noir,Red
+Burgundy,France,Chardonnay,White
+Champagne,France,Pinot Noir,Red
+Champagne,France,Chardonnay,White
+Loire Valley,France,Sauvignon Blanc,White
+Loire Valley,France,Chenin Blanc,White
+Loire Valley,France,Cabernet Franc,Red
+Rhône Valley,France,Syrah,Red
+Rhône Valley,France,Grenache,Red
+Rhône Valley,France,Viognier,White
+Alsace,France,Riesling,White
+Alsace,France,Gewürztraminer,White
+Provence,France,Grenache,Red
+Provence,France,Cinsault,Red
+Provence,France,Syrah,Red
+Languedoc-Roussillon,France,Carignan,Red
+Languedoc-Roussillon,France,Grenache,Red
+Corsica,France,Nielluccio,Red
+Corsica,France,Vermentino,White
+Jura,France,Savagnin,White
+Jura,France,Trousseau,Red
+Savoy,France,Jacquère,White
+California,United States,Cabernet Sauvignon,Red
+California,United States,Chardonnay,White
+California,United States,Zinfandel,Red
+Oregon,United States,Pinot Noir,Red
+Oregon,United States,Pinot Gris,White
+Washington,United States,Cabernet Sauvignon,Red
+Washington,United States,Riesling,White
+New York,United States,Riesling,White
+New York,United States,Cabernet Franc,Red
+Virginia,United States,Viognier,White
+Virginia,United States,Cabernet Franc,Red
+Texas,United States,Tempranillo,Red
+Texas,United States,Viognier,White
+Mendoza,Argentina,Malbec,Red
+Mendoza,Argentina,Cabernet Sauvignon,Red
+San Juan,Argentina,Syrah,Red
+La Rioja,Argentina,Bonarda,Red
+Salta,Argentina,Torrontés,White
+Catamarca,Argentina,Torrontés,White
+Patagonia,Argentina,Pinot Noir,Red
+Maipo Valley,Chile,Cabernet Sauvignon,Red
+Colchagua Valley,Chile,Carmenère,Red
+Casablanca Valley,Chile,Sauvignon Blanc,White
+Aconcagua Valley,Chile,Cabernet Sauvignon,Red
+Limarí Valley,Chile,Chardonnay,White
+Maule Valley,Chile,Cabernet Sauvignon,Red
+Itata Valley,Chile,País,Red
+Bio-Bio Valley,Chile,Pinot Noir,Red
+Elqui Valley,Chile,Syrah,Red
+Barossa Valley,Australia,Shiraz,Red
+McLaren Vale,Australia,Shiraz,Red
+Clare Valley,Australia,Riesling,White
+Coonawarra,Australia,Cabernet Sauvignon,Red
+Eden Valley,Australia,Riesling,White
+Yarra Valley,Australia,Pinot Noir,Red
+Yarra Valley,Australia,Chardonnay,White
+Mornington Peninsula,Australia,Pinot Noir,Red
+Rutherglen,Australia,Muscat,White
+Heathcote,Australia,Shiraz,Red
+Hunter Valley,Australia,Semillon,White
+Orange,Australia,Chardonnay,White
+Mudgee,Australia,Shiraz,Red
+Margaret River,Australia,Cabernet Sauvignon,Red
+Margaret River,Australia,Chardonnay,White
+Great Southern,Australia,Riesling,White
+Tasmania,Australia,Pinot Noir,Red
+Tasmania,Australia,Chardonnay,White
+Granite Belt,Australia,Verdelho,White
+Marlborough,New Zealand,Sauvignon Blanc,White
+Central Otago,New Zealand,Pinot Noir,Red
+Canterbury,New Zealand,Pinot Noir,Red
+Nelson,New Zealand,Sauvignon Blanc,White
+Hawke's Bay,New Zealand,Merlot,Red
+Hawke's Bay,New Zealand,Cabernet Sauvignon,Red
+Gisborne,New Zealand,Chardonnay,White
+Wairarapa,New Zealand,Pinot Noir,Red
+Mosel,Germany,Riesling,White
+Rheingau,Germany,Riesling,White
+Rheinhessen,Germany,Riesling,White
+Pfalz,Germany,Riesling,White
+Nahe,Germany,Riesling,White
+Baden,Germany,Spätburgunder,Red
+Franken,Germany,Silvaner,White
+Württemberg,Germany,Trollinger,Red
+Ahr,Germany,Spätburgunder,Red
+Saale-Unstrut,Germany,Müller-Thurgau,White
+Sachsen,Germany,Müller-Thurgau,White
+Rioja,Spain,Tempranillo,Red
+Ribera del Duero,Spain,Tempranillo,Red
+Priorat,Spain,Garnacha,Red
+Rías Baixas,Spain,Albariño,White
+Toro,Spain,Tempranillo,Red
+Rueda,Spain,Verdejo,White
+Jumilla,Spain,Monastrell,Red
+La Mancha,Spain,Airén,White
+Penedès,Spain,Macabeo,White
+Navarra,Spain,Garnacha,Red
+Bierzo,Spain,Mencía,Red
+Valdeorras,Spain,Godello,White
+Montsant,Spain,Garnacha,Red
+Cariñena,Spain,Cariñena,Red
+Yecla,Spain,Monastrell,Red
+Txakoli,Spain,Hondarrabi Zuri,White
+Douro Valley,Portugal,Touriga Nacional,Red
+Vinho Verde,Portugal,Loureiro,White
+Vinho Verde,Portugal,Alvarinho,White
+Dão,Portugal,Touriga Nacional,Red
+Bairrada,Portugal,Baga,Red
+Alentejo,Portugal,Aragonês,Red
+Setúbal Peninsula,Portugal,Moscatel,White
+Lisboa,Portugal,Castelão,Red
+Tejo,Portugal,Fernão Pires,White
+Madeira,Portugal,Sercial,White
+Madeira,Portugal,Verdelho,White
+Azores,Portugal,Verdelho,White
