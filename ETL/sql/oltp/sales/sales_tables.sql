@@ -1,0 +1,20 @@
+CREATE TABLE IF NOT EXISTS product(
+)
+
+
+CREATE TABLE IF NOT EXISTS cart(
+)
+
+
+CREATE TABLE IF NOT EXISTS customer(
+)
+
+
+create TABLE IF NOT EXISTS product_cart(
+)
+
+
+CREATE TABLE IF NOT EXISTS promotion(
+)
+
+
