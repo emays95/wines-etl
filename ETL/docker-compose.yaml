@@ -18,10 +18,10 @@ services:
     environment:
       POSTGRES_PASSWORD: password
       POSTGRES_USER: admin
-      POSTGRES_DB: trans_oltp
+      POSTGRES_DB: sales
 
     volumes:
-      - ./sql/oltp:/docker-entrypoint-initdb.d
+      - ./sql/oltp/sales:/docker-entrypoint-initdb.d
       - oltp_data:/var/lib/postgresql/data
 
     healthcheck:
