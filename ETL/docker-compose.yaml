@@ -2,7 +2,7 @@
 
 services:
 
-  oltp-db:
+  oltp-sales:
     image: postgres
     restart: always
     # set shared memory limit when using docker compose
@@ -14,7 +14,7 @@ services:
     #    tmpfs:
     #      size: 134217728 # 128*2^20 bytes = 128Mb
     ports:
-      - 5432:5432
+      - 5435:5432
     environment:
       POSTGRES_PASSWORD: password
       POSTGRES_USER: admin
@@ -22,14 +22,41 @@ services:
 
     volumes:
       - ./sql/oltp/sales:/docker-entrypoint-initdb.d
-      - oltp_data:/var/lib/postgresql/data
+      - oltp_sales_data:/var/lib/postgresql/data
 
-    healthcheck:
-      test: [ "CMD-SHELL", "pg_isready -U admin -d trans_oltp" ]
-      interval: 10s
-      retries: 5
-      timeout: 5s
+#    healthcheck:
+#      test: [ "CMD-SHELL", "pg_isready -U admin -d sales" ]
+#      interval: 10s
+#      retries: 5
+#      timeout: 5s
 
+  oltp-inventory:
+    image: postgres
+    restart: always
+    # set shared memory limit when using docker compose
+    shm_size: 256mb
+    # or set shared memory limit when deploy via swarm stack
+    #volumes:
+    #  - type: tmpfs
+    #    target: /dev/shm
+    #    tmpfs:
+    #      size: 134217728 # 128*2^20 bytes = 128Mb
+    ports:
+      - 5434:5432
+    environment:
+      POSTGRES_PASSWORD: password
+      POSTGRES_USER: admin
+      POSTGRES_DB: inventory
+
+    volumes:
+      - ./sql/oltp/inventory:/docker-entrypoint-initdb.d
+      - oltp_inventory_data:/var/lib/postgresql/data
+
+#    healthcheck:
+#      test: [ "CMD-SHELL", "pg_isready -U admin -d inventory" ]
+#      interval: 10s
+#      retries: 5
+#      timeout: 5s
 
   olap-db:
     image: postgres
@@ -46,27 +73,26 @@ services:
     environment:
       POSTGRES_PASSWORD: password
       POSTGRES_USER: admin
-      POSTGRES_DB: trans_olap
-
+      POSTGRES_DB: olap
     volumes:
       - ./sql/olap:/docker-entrypoint-initdb.d
       - olap_data:/var/lib/postgresql/data
 
 #    healthcheck:
-#      test: [ "CMD-SHELL", "pg_isready -U admin -d trans_olap" ]
+#      test: [ "CMD-SHELL", "pg_isready -U admin -d olap" ]
 #      interval: 10s
 #      retries: 5
 #      timeout: 5s
 
-  jupyter-notebooks:
+  notebooks:
     image: jupyter/pyspark-notebook
-    container_name: pyspark_notebooks
     ports:
       - 8888:8888
       - 4040:4040
 
     depends_on:
-      - oltp-db
+      - oltp-inventory
+      - oltp-sales
       - olap-db
 
 
@@ -84,22 +110,23 @@ services:
       "standalone"
     depends_on:
       - olap-db
-      - oltp-db
-      - jupyter-notebooks
+      - oltp-inventory
+      - oltp-sales
+      - notebooks
     ports:
       - 8080:8080
     volumes:
-      - ./airflow/dags:/opt/airflow/dags
+      - ./airflow/dags:/opt/airflow/dags # airflow/dags
 
 
-  spark:
-    image: bitnami/spark:latest
-    container_name: spark
-    ports:
-      - 8081:8081 # UI
-      - 7077:7077 # master port
-    volumes:
-      - ./python/spark:/opt/spark/jobs
+#  spark:
+#    image: bitnami/spark:latest
+#    container_name: spark
+#    ports:
+#      - 8081:8081 # UI
+#      - 7077:7077 # master port
+#    volumes:
+#      - ./python/spark:/opt/spark/jobs
 
 
 #
@@ -110,5 +137,7 @@ services:
 #      - 8080:8080
 
 volumes:
-  oltp_data:
+  oltp_sales_data:
+  oltp_inventory_data:
   olap_data:
+  # airflow/dags:
